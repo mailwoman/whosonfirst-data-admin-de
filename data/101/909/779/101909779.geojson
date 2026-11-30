@@ -30,6 +30,29 @@
     "lbl:longitude":13.407032,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2950159: \"Berlin\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2950159"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101909779 name=Spree-Athens language=eng privateuse=colloquial: \"Four eng rows are literary epithets and their glosses, and \"Athens on the Spree\" puts the token Athens on Berlin.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101909779 name=Athens on the Spree language=eng privateuse=colloquial: \"Four eng rows are literary epithets and their glosses, and \"Athens on the Spree\" puts the token Athens on Berlin.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101909779 name=The Grey City language=eng privateuse=colloquial: \"Four eng rows are literary epithets and their glosses, and \"Athens on the Spree\" puts the token Athens on Berlin.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101909779 name=Die graue Stadt language=eng privateuse=colloquial: \"Four eng rows are literary epithets and their glosses, and \"Athens on the Spree\" puts the token Athens on Berlin.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":52.524932,
     "mps:longitude":13.407032,
     "mz:hierarchy_label":1,
@@ -226,12 +249,6 @@
     ],
     "name:eng_gb_x_preferred":[
         "Berlin"
-    ],
-    "name:eng_x_colloquial":[
-        "Spree-Athens",
-        "Athens on the Spree",
-        "The Grey City",
-        "Die graue Stadt"
     ],
     "name:eng_x_preferred":[
         "Berlin"
@@ -941,6 +958,7 @@
     "wof:concordances":{
         "eg:gisco_id":"DE_11000000",
         "eurostat:nuts_2021_id":"11000000",
+        "gn:id":2950159,
         "gp:id":667027,
         "wd:id":"Q64"
     },
@@ -963,7 +981,7 @@
         }
     ],
     "wof:id":101909779,
-    "wof:lastmodified":1690871402,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Berlin",
     "wof:parent_id":1377694153,

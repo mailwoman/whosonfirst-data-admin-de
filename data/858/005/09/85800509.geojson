@@ -13,6 +13,12 @@
     "lbl:latitude":47.404626,
     "lbl:longitude":8.569298,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row admin-global-priority.db names (id=101748463, name='Z\u00fcrich', language='ceb', privateuse='preferred'): \"Z\u00fcrich\"",
+            "property":"name:ceb_x_preferred"
+        }
+    ],
     "mps:latitude":47.402067,
     "mps:longitude":8.56805,
     "mz:hierarchy_label":1,
@@ -25,9 +31,6 @@
     "mz:min_zoom":13.0,
     "mz:tier_locality":4,
     "mz:tier_metro":1,
-    "name:ceb_x_preferred":[
-        "Z\u00fcrich"
-    ],
     "name:deu_x_preferred":[
         "Schwamendingen"
     ],
@@ -126,7 +129,7 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690871162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schwamendingen",
     "wof:parent_id":101748463,
     "wof:placetype":"neighbourhood",

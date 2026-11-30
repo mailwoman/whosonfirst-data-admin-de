@@ -50,6 +50,13 @@
     "lbl:longitude":9.039156,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2854655: \"Petershagen\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2854655"
+        }
+    ],
     "mps:latitude":52.403269,
     "mps:longitude":9.039156,
     "mz:hierarchy_label":1,
@@ -357,7 +364,7 @@
     "wof:concordances":{
         "eg:gisco_id":"DE_05770028",
         "eurostat:nuts_2021_id":"05770028",
-        "gn:id":2854653,
+        "gn:id":2854655,
         "gp:id":684656,
         "qs_pg:id":185559,
         "wd:id":"Q182857",
@@ -386,7 +393,7 @@
         }
     ],
     "wof:id":1175611289,
-    "wof:lastmodified":1690871224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petershagen",
     "wof:parent_id":1377691943,
     "wof:placetype":"locality",

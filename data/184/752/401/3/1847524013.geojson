@@ -11,6 +11,13 @@
     "iso:country":"DE",
     "lbl:latitude":53.617608,
     "lbl:longitude":9.927127,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2911293: \"Eimsb\u00fcttel\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2911293"
+        }
+    ],
     "mps:latitude":53.617608,
     "mps:longitude":9.927127,
     "mz:hierarchy_label":1,
@@ -117,6 +124,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2911293,
         "wd:id":"Q1632"
     },
     "wof:country":"DE",
@@ -140,7 +148,7 @@
     "wof:lang_x_spoken":[
         "deu"
     ],
-    "wof:lastmodified":1690874623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eimsbuttel",
     "wof:parent_id":101748841,
     "wof:placetype":"borough",

@@ -29,6 +29,16 @@
     "lbl:longitude":12.912219,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101748601 name=\u039a\u03b5mu\u03bd\u03b9\u03c4\u03c3 language=und privateuse=variant: \"The first is a garbled Greek transliteration with Latin \"mu\" inside it beside the correct \u039a\u03b5\u03bc\u03bd\u03b9\u03c4\u03c3, and ZTZ is a transport code, not a name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101748601 name=ZTZ language=eng privateuse=variant: \"The first is a garbled Greek transliteration with Latin \"mu\" inside it beside the correct \u039a\u03b5\u03bc\u03bd\u03b9\u03c4\u03c3, and ZTZ is a transport code, not a name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":50.83382,
     "mps:longitude":12.912219,
     "mz:hierarchy_label":1,
@@ -125,9 +135,6 @@
     ],
     "name:eng_x_preferred":[
         "Chemnitz"
-    ],
-    "name:eng_x_variant":[
-        "ZTZ"
     ],
     "name:epo_x_preferred":[
         "Chemnitz"
@@ -419,7 +426,6 @@
     ],
     "name:und_x_variant":[
         "Kemnits",
-        "\u039a\u03b5mu\u03bd\u03b9\u03c4\u03c3",
         "\u039a\u03b5\u03bc\u03bd\u03b9\u03c4\u03c3"
     ],
     "name:urd_x_preferred":[
@@ -635,7 +641,7 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690872674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chemnitz",
     "wof:parent_id":1377685367,
     "wof:placetype":"locality",

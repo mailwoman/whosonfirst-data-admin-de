@@ -29,6 +29,12 @@
     "lbl:longitude":9.435791,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1377683371 name=Flensburg: \"Flensburg is a county-level city (kreisfreie Stadt) and not part of Handewitt or Schleswig-Flensburg; the localadmin Flensburg (1377683371) exists.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":54.740015,
     "mps:longitude":9.435791,
     "mz:hierarchy_label":1,
@@ -470,11 +476,11 @@
     "woe:name_adm1":"Schleswig-Holstein",
     "woe:placetype":"LocalAdmin",
     "wof:belongsto":[
-        85682517,
-        102191581,
-        1377684347,
         85633111,
-        102064159
+        85682517,
+        102064157,
+        102191581,
+        1377683371
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -498,16 +504,16 @@
         {
             "continent_id":102191581,
             "country_id":85633111,
-            "county_id":102064159,
-            "localadmin_id":1377684347,
+            "county_id":102064157,
+            "localadmin_id":1377683371,
             "locality_id":101906421,
             "region_id":85682517
         }
     ],
     "wof:id":101906421,
-    "wof:lastmodified":1690871721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flensburg",
-    "wof:parent_id":1377684347,
+    "wof:parent_id":1377683371,
     "wof:placetype":"locality",
     "wof:population":90164,
     "wof:population_rank":8,

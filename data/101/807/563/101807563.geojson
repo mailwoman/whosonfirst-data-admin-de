@@ -44,6 +44,13 @@
     "lbl:longitude":8.631189,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2904886: \"Hiddenhausen\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2904886"
+        }
+    ],
     "mps:latitude":52.168032,
     "mps:longitude":8.631189,
     "mz:hierarchy_label":1,
@@ -352,7 +359,7 @@
     "wof:concordances":{
         "eg:gisco_id":"DE_05758016",
         "eurostat:nuts_2021_id":"05758016",
-        "gn:id":2912821,
+        "gn:id":2904886,
         "gp:id":659844,
         "qs_pg:id":38562,
         "wd:id":"Q53908",
@@ -382,7 +389,7 @@
         }
     ],
     "wof:id":101807563,
-    "wof:lastmodified":1690873509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hiddenhausen",
     "wof:parent_id":1377691599,
     "wof:placetype":"locality",

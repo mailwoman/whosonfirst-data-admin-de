@@ -29,6 +29,13 @@
     "lbl:longitude":11.095246,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2844265: \"Roth\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2844265"
+        }
+    ],
     "mps:latitude":49.247733,
     "mps:longitude":11.095246,
     "mz:hierarchy_label":1,
@@ -389,7 +396,7 @@
         "eg:gisco_id":"DE_09576143",
         "eurostat:nuts_2021_id":"09576143",
         "fct:id":"071c5ddc-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2844256,
+        "gn:id":2844265,
         "gp:id":689852,
         "qs_pg:id":239568,
         "wd:id":"Q504019"
@@ -423,7 +430,7 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690872600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roth",
     "wof:parent_id":1377690091,
     "wof:placetype":"locality",

@@ -29,6 +29,13 @@
     "lbl:longitude":7.05154,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2921466: \"Gelsenkirchen\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2921466"
+        }
+    ],
     "mps:latitude":51.628151,
     "mps:longitude":7.05154,
     "mz:hierarchy_label":1,
@@ -411,6 +418,7 @@
     "wof:concordances":{
         "eg:gisco_id":"DE_05513000",
         "eurostat:nuts_2021_id":"05513000",
+        "gn:id":2921466,
         "gp:id":685572,
         "wd:id":"Q2765"
     },
@@ -434,7 +442,7 @@
         }
     ],
     "wof:id":101907659,
-    "wof:lastmodified":1690871572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gelsenkirchen",
     "wof:parent_id":1377691079,
     "wof:placetype":"locality",

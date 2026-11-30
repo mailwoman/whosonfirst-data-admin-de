@@ -29,6 +29,13 @@
     "lbl:longitude":12.523106,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2945358: \"Brandenburg an der Havel\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2945358"
+        }
+    ],
     "mps:latitude":52.421197,
     "mps:longitude":12.523106,
     "mz:hierarchy_label":1,
@@ -425,7 +432,7 @@
     "wof:concordances":{
         "eg:gisco_id":"DE_12051000",
         "eurostat:nuts_2021_id":"12051000",
-        "gn:id":2857129,
+        "gn:id":2945358,
         "gp:id":640720,
         "qs_pg:id":279302,
         "wd:id":"Q3931",
@@ -454,7 +461,7 @@
         }
     ],
     "wof:id":101748813,
-    "wof:lastmodified":1690872668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brandenburg an der Havel",
     "wof:parent_id":1377694165,
     "wof:placetype":"locality",

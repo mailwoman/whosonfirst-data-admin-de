@@ -29,6 +29,16 @@
     "lbl:longitude":8.748549,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101906949 name=Darmundestadt language=und privateuse=variant: \"The row is a corruption of Darmstadt that no source spells this way.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row spr id=1377692789 name=Darmstadt: \"Darmstadt is a kreisfreie Stadt with its own localadmin and county records; the record hangs under a neighbouring municipality and that municipality's rural county.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":49.921534,
     "mps:longitude":8.748549,
     "mz:hierarchy_label":1,
@@ -400,9 +410,6 @@
     "name:ukr_x_preferred":[
         "\u0414\u0430\u0440\u043c\u0448\u0442\u0430\u0434\u0442"
     ],
-    "name:und_x_variant":[
-        "Darmundestadt"
-    ],
     "name:urd_x_preferred":[
         "\u062f\u0631\u0645\u0633\u062a\u0627\u062f\u062a"
     ],
@@ -480,12 +487,12 @@
     "src:population":"eurostat",
     "src:population_date":"2020",
     "wof:belongsto":[
-        85682531,
-        102191581,
         85633111,
-        1377693127,
+        85682531,
+        102063543,
+        102191581,
         404227581,
-        102063549
+        1377692789
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -509,17 +516,17 @@
         {
             "continent_id":102191581,
             "country_id":85633111,
-            "county_id":102063549,
-            "localadmin_id":1377693127,
+            "county_id":102063543,
+            "localadmin_id":1377692789,
             "locality_id":101906949,
             "macrocounty_id":404227581,
             "region_id":85682531
         }
     ],
     "wof:id":101906949,
-    "wof:lastmodified":1690871706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darmstadt",
-    "wof:parent_id":1377693127,
+    "wof:parent_id":1377692789,
     "wof:placetype":"locality",
     "wof:population":159878,
     "wof:population_rank":9,

@@ -28,6 +28,13 @@
     "lbl:longitude":7.849124,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2857306: \"Olpe\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2857306"
+        }
+    ],
     "mps:latitude":51.026592,
     "mps:longitude":7.849124,
     "mz:hierarchy_label":1,
@@ -357,7 +364,7 @@
     "wof:concordances":{
         "eg:gisco_id":"DE_05966024",
         "eurostat:nuts_2021_id":"05966024",
-        "gn:id":2857305,
+        "gn:id":2857306,
         "gp:id":683255,
         "qs_pg:id":992555,
         "wd:id":"Q10898"
@@ -386,7 +393,7 @@
         }
     ],
     "wof:id":101809985,
-    "wof:lastmodified":1690873571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olpe",
     "wof:parent_id":1377692491,
     "wof:placetype":"locality",

@@ -29,6 +29,13 @@
     "lbl:longitude":12.114729,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2849483: \"Regensburg\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2849483"
+        }
+    ],
     "mps:latitude":49.021388,
     "mps:longitude":12.114729,
     "mz:hierarchy_label":1,
@@ -613,7 +620,7 @@
         "eg:gisco_id":"DE_09362000",
         "eurostat:nuts_2021_id":"09362000",
         "fb:id":"en.regensburg",
-        "gn:id":2832492,
+        "gn:id":2849483,
         "gp:id":687337,
         "loc:id":"n79129587",
         "nyt:id":"41934010942378621631",
@@ -656,7 +663,7 @@
         }
     ],
     "wof:id":101748525,
-    "wof:lastmodified":1690872681,
+    "wof:lastmodified":1796066469,
     "wof:name":"Regensburg",
     "wof:parent_id":1377685627,
     "wof:placetype":"locality",

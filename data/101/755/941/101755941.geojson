@@ -44,6 +44,13 @@
     "lbl:longitude":8.444456,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2902533: \"Hofheim am Taunus\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2902533"
+        }
+    ],
     "mps:latitude":50.087126,
     "mps:longitude":8.444456,
     "mz:hierarchy_label":1,
@@ -251,7 +258,7 @@
     "wof:concordances":{
         "eg:gisco_id":"DE_06436007",
         "eurostat:nuts_2021_id":"06436007",
-        "gn:id":2902535,
+        "gn:id":2902533,
         "gp:id":660868,
         "loc:id":"n81072008",
         "qs_pg:id":142401,
@@ -282,7 +289,7 @@
         }
     ],
     "wof:id":101755941,
-    "wof:lastmodified":1690871650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hofheim am Taunus",
     "wof:parent_id":1377693803,
     "wof:placetype":"locality",

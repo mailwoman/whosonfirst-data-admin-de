@@ -13,6 +13,13 @@
     "lbl:latitude":52.591439,
     "lbl:longitude":13.284953,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2848756: \"Reinickendorf\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2848756"
+        }
+    ],
     "mps:latitude":52.591439,
     "mps:longitude":13.284953,
     "mz:hierarchy_label":1,
@@ -110,7 +117,9 @@
         101909779
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":2848756
+    },
     "wof:country":"DE",
     "wof:geomhash":"5d3b915dd1a34d0914706aa1b90fbfdf",
     "wof:hierarchy":[
@@ -124,7 +133,7 @@
         }
     ],
     "wof:id":1108815551,
-    "wof:lastmodified":1566712945,
+    "wof:lastmodified":1796066469,
     "wof:name":"Reinickendorf",
     "wof:parent_id":101909779,
     "wof:placetype":"borough",

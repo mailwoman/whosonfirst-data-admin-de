@@ -29,6 +29,13 @@
     "lbl:longitude":8.458874,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2872079: \"Melle\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2872079"
+        }
+    ],
     "mps:latitude":52.150281,
     "mps:longitude":8.458874,
     "mz:hierarchy_label":1,
@@ -357,6 +364,7 @@
     "wof:concordances":{
         "eg:gisco_id":"DE_03459024",
         "eurostat:nuts_2021_id":"03459024",
+        "gn:id":2872079,
         "gp:id":658884,
         "wd:id":"Q6954"
     },
@@ -377,7 +385,7 @@
         }
     ],
     "wof:id":101907705,
-    "wof:lastmodified":1690871590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Melle",
     "wof:parent_id":1377691635,
     "wof:placetype":"locality",

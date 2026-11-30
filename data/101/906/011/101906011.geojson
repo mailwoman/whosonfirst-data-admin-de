@@ -29,6 +29,12 @@
     "lbl:longitude":8.769869,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1377688433 name=Heidelberg: \"Heidelberg is a kreisfreie Stadt with its own localadmin and county records; the record hangs under a neighbouring municipality and that municipality's rural county.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":49.37625,
     "mps:longitude":8.769869,
     "mz:hierarchy_label":1,
@@ -496,12 +502,12 @@
     "woe:name_adm1":"Baden-W\u00fcrttemberg",
     "woe:placetype":"LocalAdmin",
     "wof:belongsto":[
-        85682567,
-        102191581,
         85633111,
-        1377688757,
+        85682567,
+        102063443,
+        102191581,
         404227555,
-        102063481
+        1377688433
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -528,17 +534,17 @@
         {
             "continent_id":102191581,
             "country_id":85633111,
-            "county_id":102063481,
-            "localadmin_id":1377688757,
+            "county_id":102063443,
+            "localadmin_id":1377688433,
             "locality_id":101906011,
             "macrocounty_id":404227555,
             "region_id":85682567
         }
     ],
     "wof:id":101906011,
-    "wof:lastmodified":1690871725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Heidelberg",
-    "wof:parent_id":1377688757,
+    "wof:parent_id":1377688433,
     "wof:placetype":"locality",
     "wof:population":161485,
     "wof:population_rank":9,

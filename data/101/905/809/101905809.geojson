@@ -29,6 +29,12 @@
     "lbl:longitude":9.11924,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1377686805 name=Stuttgart: \"Stuttgart is a kreisfreie Stadt with its own localadmin and county records; the record hangs under a neighbouring municipality and that municipality's rural county.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":48.70631,
     "mps:longitude":9.11924,
     "mz:hierarchy_label":1,
@@ -654,12 +660,12 @@
     "wd:population":612441,
     "wd:wordcount":11166,
     "wof:belongsto":[
-        85682567,
-        102191581,
         85633111,
-        1377687045,
+        85682567,
+        102063349,
+        102191581,
         404227549,
-        102063329
+        1377686805
     ],
     "wof:breaches":[],
     "wof:capital_of":[
@@ -690,8 +696,8 @@
         {
             "continent_id":102191581,
             "country_id":85633111,
-            "county_id":102063329,
-            "localadmin_id":1377687045,
+            "county_id":102063349,
+            "localadmin_id":1377686805,
             "locality_id":101905809,
             "macrocounty_id":404227549,
             "region_id":85682567
@@ -701,9 +707,9 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690872927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stuttgart",
-    "wof:parent_id":1377687045,
+    "wof:parent_id":1377686805,
     "wof:placetype":"locality",
     "wof:population":635911,
     "wof:population_rank":11,

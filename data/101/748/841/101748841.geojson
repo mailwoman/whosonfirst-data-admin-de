@@ -32,6 +32,16 @@
     "lbl:longitude":10.007046,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101748841 name=Gateway to the world language=eng privateuse=colloquial: \"Both rows are the city's slogan and its English gloss, stored as eng names.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101748841 name=Das Tor zur Welt language=eng privateuse=colloquial: \"Both rows are the city's slogan and its English gloss, stored as eng names.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":53.576158,
     "mps:longitude":10.007046,
     "mz:hierarchy_label":1,
@@ -188,10 +198,6 @@
     ],
     "name:eml_x_preferred":[
         "Amb\u00fbrg"
-    ],
-    "name:eng_x_colloquial":[
-        "Gateway to the world",
-        "Das Tor zur Welt"
     ],
     "name:eng_x_preferred":[
         "Hamburg"
@@ -900,7 +906,7 @@
         }
     ],
     "wof:id":101748841,
-    "wof:lastmodified":1690872662,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Hamburg",
     "wof:parent_id":1377684829,
