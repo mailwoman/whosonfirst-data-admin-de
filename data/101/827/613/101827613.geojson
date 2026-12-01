@@ -359,7 +359,7 @@
         "eg:gisco_id":"DE_08225074",
         "eurostat:nuts_2021_id":"08225074",
         "fct:id":"07511964-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2858416,
+        "gn:id":2858417,
         "gp:id":682708,
         "qs_pg:id":1038850,
         "wd:id":"Q552138"
@@ -388,7 +388,7 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690872015,
+    "wof:lastmodified":1796117942,
     "wof:name":"Obrigheim",
     "wof:parent_id":1377688511,
     "wof:placetype":"locality",

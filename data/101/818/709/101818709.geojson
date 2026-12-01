@@ -345,7 +345,7 @@
     "wof:concordances":{
         "eg:gisco_id":"DE_01053136",
         "eurostat:nuts_2021_id":"01053136",
-        "gn:id":2804254,
+        "gn:id":2804255,
         "gp:id":708968,
         "qs_pg:id":987318,
         "wd:id":"Q199283"
@@ -371,7 +371,7 @@
         }
     ],
     "wof:id":101818709,
-    "wof:lastmodified":1690871928,
+    "wof:lastmodified":1796117942,
     "wof:name":"Ziethen",
     "wof:parent_id":1377683449,
     "wof:placetype":"locality",
